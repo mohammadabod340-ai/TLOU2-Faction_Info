@@ -1,0 +1,27 @@
+﻿@model GunsStore.Models.Gun
+
+<form asp-action="CreateGun" method="post">
+	<label>
+		<span>Name</span>
+		<input asp-for=@Model.Name />
+
+	</label>
+
+	<label>
+		<span>Bio</span>
+		<input asp-for=@Model.Description />
+
+	</label>
+	<label>
+		<span>FactionId</span>
+		<input asp-for=@Model.FactionId />
+
+	</label>
+	<label>
+		<span>ImagePath</span>
+		<input type="text" asp-for=@Model.ImagePath/>
+
+	</label>
+	<button type="submit">Create Gun</button>
+
+</form>

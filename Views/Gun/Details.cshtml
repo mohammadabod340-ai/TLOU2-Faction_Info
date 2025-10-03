@@ -1,0 +1,70 @@
+﻿@model GunsStore.Models.Gun
+
+<style>
+    body {
+        background-color: #121212; /* dark background */
+        color: #f0f0f0;
+        font-family: Arial, sans-serif;
+    }
+
+    .container {
+        display: flex;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 30px;
+    }
+
+    .gun-image {
+        max-width: 300px;
+        border-radius: 12px;
+        box-shadow: 0 6px 12px rgba(0,0,0,0.6);
+    }
+
+    .details {
+        flex: 1;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: 2rem;
+    }
+
+    h2 {
+        margin: 10px 0;
+        font-size: 1.3rem;
+        color: #cccccc;
+    }
+
+    p {
+        margin: 10px 0 20px;
+        line-height: 1.5;
+    }
+
+    .btn-back {
+        background-color: #1f1f1f;
+        color: #f0f0f0;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.2s;
+    }
+
+    .btn-back:hover {
+        background-color: #333333;
+    }
+</style>
+
+<div class="container">
+    <img src="@Model.ImagePath" alt="@Model.Name" class="gun-image" />
+
+    <div class="details">
+        <h1>Faction :@Model.faction.Name</h1>
+        <h2>@Model.Name</h2>
+        <p>@Model.Description</p>
+
+        <a class="btn-back" href="/Faction/Details/@Model.FactionId">⬅ Back to Faction</a>
+    </div>
+</div>
+

@@ -1,0 +1,24 @@
+﻿@model IEnumerable<GunsStore.Models.Gun>
+
+<h1>
+
+	All Guns
+
+</h1>
+
+@foreach (var gun in Model)
+{
+	
+
+	<div>
+		<a>Faction Name :@gun.faction.Name </a>
+		<img src="@gun.ImagePath" alt="Gun Image" width="150" /><br />
+		<a>Name :@gun.Name</a>
+
+
+
+	</div>
+}
+
+	
+
